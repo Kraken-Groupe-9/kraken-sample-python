@@ -46,7 +46,7 @@ def main() -> None:
     source = os.environ.get("SOURCE_URL", "data/stations.csv")
     output_dir = os.environ.get("OUTPUT_DIR", "output")
     out_file = run(source, output_dir)
-    print(f"Version 2 - Écrit : {out_file}")
+    print(f"Écrit : {out_file}")
 
 
 if __name__ == "__main__":
